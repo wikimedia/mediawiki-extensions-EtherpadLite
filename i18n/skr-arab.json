@@ -1,10 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"etherpadlite-desc": "صفحیاں تے ہک یا ڈھیر Etherpad Lite پیڈ شامل کرݨ کیتے &lt;eplite&gt; پارسر ٹیگ شامل کریندے (جیڑھے مقامی یا بیرونی Etherpad Lite سرور/سروراں تے ہوسٹ تھیندے ہن)",
 	"etherpadlite-tracking-category": "ایمبیڈ تھئے ایتھرپیڈ آلے ورقے",
 	"etherpadlite-tracking-category-desc": "ورقہ <code>&lt;eplite&gt;</code> ٹیگ نال ایتھرپیڈ کوں ایمبیڈ کریندے۔",
-	"etherpadlite-invalid-pad-url": "\"$1\" جائز ایتھرپیڈ لائٹ یوآرایل یا پیڈ ناں کائنی۔"
+	"etherpadlite-invalid-pad-url": "\"$1\" جائز ایتھرپیڈ لائٹ یوآرایل یا پیڈ ناں کائنی۔",
+	"etherpadlite-url-is-not-whitelisted": "\"$1\" اجازت یافتہ Etherpad Lite سروراں دی وائٹ لسٹ وچ کائنی۔ {{PLURAL:$3|$2 واحد اجازت یافتہ سرور ہے|اجازت یافتہ سرور اے ہن: $2}}۔",
+	"etherpadlite-empty-whitelist": "\"$1\" اجازت آلے Etherpad Lite سروراں دی وائٹ لسٹ وچ کائنی۔ وائٹ لسٹ وچ کوئی اجازت آلا سرور کائنی۔",
+	"etherpadlite-pad-used-more-than-once": "پیڈ \"$1\" ایں صفحے تے پہلے ورتیا ڳیا ہے؛ تساں ہک صفحے تے ٻہوں سارے پیڈ رکھ سڳدے او، پر صرف جے او وکھرے پیڈ ہوون۔"
 }
